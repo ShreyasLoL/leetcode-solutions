@@ -8,10 +8,9 @@
 
 | Topic | Folder | Problems |
 | :--- | :--- | :--- |
-| Arrays & Strings | [arrays-strings/](./arrays-strings/) | Two Sum, Reverse String, Valid Anagram, Best Time to Buy and Sell Stock, Longest Common Prefix, Longest Substring Without Repeating Characters, Longest Palindromic Substring, Zigzag Conversion, String to Integer (atoi) |
-| Basic Algorithms | [basic-algorithms/](./basic-algorithms/) | Binary Search, Move Zeroes, Median of Two Sorted Arrays, Reverse Integer, Palindrome Number |
-| Stacks | [stacks/](./stacks/) | Valid Parentheses |
-| Linked Lists | [linked-lists/](./linked-lists/) | Reverse Linked List, Add Two Numbers |
+| Arrays & Strings | [arrays-strings/](./arrays-strings/) | Two Sum, Longest Substring Without Repeating Characters, Longest Palindromic Substring, Zigzag Conversion, String to Integer (atoi) |
+| Basic Algorithms | [basic-algorithms/](./basic-algorithms/) | Median of Two Sorted Arrays, Reverse Integer, Palindrome Number |
+| Linked Lists | [linked-lists/](./linked-lists/) | Add Two Numbers |
 
 ## Progress Tracker
 
